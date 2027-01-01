@@ -1,0 +1,47 @@
+{
+  "zones": {
+    ".": {
+      "authoritative": true,
+      "records": {
+        "ptithcm.edu.vn.": [
+          { "type": "NS", "value": "ns1.ptithcm.edu.vn.", "ttl": 3600 }
+        ],
+        "ns1.ptithcm.edu.vn.": [
+          { "type": "A", "value": "10.0.0.10", "ttl": 3600 }
+        ]
+      }
+    },
+    "ptithcm.edu.vn.": {
+      "authoritative": true,
+      "records": {
+        "lab.ptithcm.edu.vn.": [
+          { "type": "NS", "value": "ns1.lab.ptithcm.edu.vn.", "ttl": 1800 }
+        ],
+        "ns1.lab.ptithcm.edu.vn.": [
+          { "type": "A", "value": "10.0.1.10", "ttl": 1800 }
+        ],
+        "www.ptithcm.edu.vn.": [
+          { "type": "A", "value": "203.162.4.191", "ttl": 600 }
+        ]
+      }
+    },
+    "lab.ptithcm.edu.vn.": {
+      "authoritative": true,
+      "records": {
+        "rpc.lab.ptithcm.edu.vn.": [
+          { "type": "CNAME", "value": "calc-01.lab.ptithcm.edu.vn.", "ttl": 300 }
+        ],
+        "api.lab.ptithcm.edu.vn.": [
+          { "type": "CNAME", "value": "rpc.lab.ptithcm.edu.vn.", "ttl": 300 }
+        ],
+        "calc-01.lab.ptithcm.edu.vn.": [
+          { "type": "A", "value": "127.0.0.1", "ttl": 300 }
+        ],
+        "backup.lab.ptithcm.edu.vn.": [
+          { "type": "A", "value": "127.0.0.2", "ttl": 300 }
+        ]
+      }
+    }
+  }
+}
+
